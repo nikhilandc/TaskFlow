@@ -1,0 +1,152 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Demo User",
+      "email": "demo@taskflow.dev",
+      "password": "demo1234"
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Redesign onboarding checklist",
+      "description": "Cut steps from 7 to 4 based on last month's drop-off data",
+      "status": "review",
+      "priority": "low",
+      "assignee": "Meera",
+      "dueDate": "2026-11-04",
+      "createdAt": "2026-11-01T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "Fix invoice rounding bug",
+      "description": "GST totals are off by ₹1 on some multi-line invoices",
+      "status": "todo",
+      "priority": "low",
+      "assignee": "",
+      "dueDate": "2026-11-07",
+      "createdAt": "2026-11-02T10:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Draft Q3 roadmap",
+      "description": "Collect inputs from sales and support before Friday",
+      "status": "todo",
+      "priority": "medium",
+      "assignee": "",
+      "dueDate": "2026-11-10",
+      "createdAt": "2026-11-03T10:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Migrate auth to refresh tokens",
+      "description": "",
+      "status": "todo",
+      "priority": "high",
+      "assignee": "Priya",
+      "dueDate": "2026-11-13",
+      "createdAt": "2026-11-04T10:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "title": "Write API docs for /projects",
+      "description": "Include pagination and error examples",
+      "status": "todo",
+      "priority": "low",
+      "assignee": "Meera",
+      "dueDate": "2026-11-16",
+      "createdAt": "2026-11-05T10:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "title": "Set up Sentry alerts",
+      "description": "Only page on-call for P1 errors",
+      "status": "done",
+      "priority": "low",
+      "assignee": "Priya",
+      "dueDate": "2026-11-19",
+      "createdAt": "2026-11-06T10:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "title": "Customer interview: Kapoor Logistics",
+      "description": "Focus on how they assign tasks across warehouses",
+      "status": "todo",
+      "priority": "high",
+      "assignee": "Meera",
+      "dueDate": "2026-11-22",
+      "createdAt": "2026-11-07T10:00:00.000Z"
+    },
+    {
+      "id": 8,
+      "title": "Audit colour contrast on dashboard",
+      "description": "Check every text token against WCAG AA",
+      "status": "todo",
+      "priority": "high",
+      "assignee": "Aarav",
+      "dueDate": "2026-11-25",
+      "createdAt": "2026-11-08T10:00:00.000Z"
+    },
+    {
+      "id": 10,
+      "title": "Plan team offsite",
+      "description": "Shortlist venues near Jaipur",
+      "status": "todo",
+      "priority": "high",
+      "assignee": "",
+      "dueDate": "2026-12-01",
+      "createdAt": "2026-11-10T10:00:00.000Z"
+    },
+    {
+      "id": 11,
+      "title": "Review pricing page copy",
+      "description": "",
+      "status": "done",
+      "priority": "low",
+      "assignee": "Priya",
+      "dueDate": "2026-12-04",
+      "createdAt": "2026-11-11T10:00:00.000Z"
+    },
+    {
+      "id": 12,
+      "title": "Upgrade React Router",
+      "description": "Test nested layouts after upgrade",
+      "status": "todo",
+      "priority": "high",
+      "assignee": "Priya",
+      "dueDate": "2026-12-07",
+      "createdAt": "2026-11-12T10:00:00.000Z"
+    },
+    {
+      "id": 13,
+      "title": "Load test task search endpoint",
+      "description": "Target p95 under 200ms at 50 rps",
+      "status": "review",
+      "priority": "medium",
+      "assignee": "Priya",
+      "dueDate": "2026-12-10",
+      "createdAt": "2026-11-13T10:00:00.000Z"
+    },
+    {
+      "id": 14,
+      "title": "Clean up stale feature flags",
+      "description": "",
+      "status": "todo",
+      "priority": "high",
+      "assignee": "Rohan",
+      "dueDate": "2026-11-03",
+      "createdAt": "2026-11-14T10:00:00.000Z"
+    },
+    {
+      "id": 15,
+      "title": "Prepare demo for investor call",
+      "description": "Keep it under 8 minutes",
+      "status": "in_progress",
+      "priority": "low",
+      "assignee": "",
+      "dueDate": "2026-11-06",
+      "createdAt": "2026-11-15T10:00:00.000Z"
+    }
+  ]
+}
